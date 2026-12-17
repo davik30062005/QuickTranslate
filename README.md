@@ -4,7 +4,7 @@ Gõ tiếng Việt có dấu hoặc không dấu (kèm teencode, viết tắt, l
 
 ## Tải về
 
-Tải bản `.exe` dựng sẵn ở mục [Releases](https://github.com/davik30062005/ValoQuickTranslate/releases/latest) (không kèm API key), giải nén ra một thư mục cố định, mở `config.json` điền key rồi chạy `QuickTranslate.exe`. Xem `HUONG_DAN.txt` trong file zip.
+Tải bản `.exe` dựng sẵn ở mục [Releases](https://github.com/davik30062005/QuickTranslate/releases/latest) (không kèm API key), giải nén ra một thư mục cố định, mở `config.json` điền key rồi chạy `QuickTranslate.exe`. Xem `HUONG_DAN.txt` trong file zip.
 
 ## Cài đặt nhanh (chạy từ mã nguồn)
 
@@ -89,7 +89,7 @@ Sửa file xong tự nạp lại sau ~1 giây, không cần khởi động lại
 
 Dự án còn nhiều chỗ chưa hoàn thiện, mọi đóng góp đều được chào đón!
 
-- **Báo lỗi / đề xuất:** mở [Issue](https://github.com/davik30062005/ValoQuickTranslate/issues), ghi rõ câu đã gõ, kết quả nhận được và kết quả mong muốn. **Đừng dán API key** vào issue.
+- **Báo lỗi / đề xuất:** mở [Issue](https://github.com/davik30062005/QuickTranslate/issues), ghi rõ câu đã gõ, kết quả nhận được và kết quả mong muốn. **Đừng dán API key** vào issue.
 - **Gửi code:** fork repo, tạo nhánh mới, commit rồi mở Pull Request mô tả ngắn thay đổi và cách đã thử.
 
 Những việc đang cần giúp:
