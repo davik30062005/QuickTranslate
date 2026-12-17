@@ -1,0 +1,53 @@
+QuickTranslate - go tieng Viet khong dau, tu dich sang tieng Anh, dan bang Ctrl+V
+====================================================================================
+
+CAI DAT (1 lan)
+1. Giai nen ca thu muc ra mot cho co dinh, vd: C:\QuickTranslate
+   (dung chay truc tiep trong file zip, dung de trong Downloads roi xoa).
+2. Mo config.json bang Notepad, dan API key Claude vao "api_key": "..." roi luu.
+   Tao key o console.anthropic.com.
+   (Tuy chon) Dich giong noi: tao key MIEN PHI o console.groq.com -> API Keys,
+   dan vao "voice_api_key": "..." roi luu.
+3. Chay QuickTranslate.exe.
+   Neu Windows hien "Windows protected your PC": bam "More info" -> "Run anyway".
+   App chay ngam, icon chu Q do o khay he thong, tu khoi dong cung Windows.
+
+CACH DUNG
+- Bam nhanh 2 lan Right Alt -> o nhap hien o goc duoi ben trai.
+- Go khong dau (vd: toi nay di an ko) -> Enter. Nghe "ting" la da copy.
+- Ctrl+V vao khung chat bat ky (game, Discord, trinh duyet...).
+- Huy o nhap: bam nhanh 2 lan Right Alt lan nua.
+- Valorant: de Display Mode = Windowed Fullscreen.
+
+DICH GIONG NOI (noi tieng Viet -> ngon ngu dang chon)
+- GIU phim Right Shift va noi -> o hien "Dang nghe..." (khong chiem focus game).
+- Nha phim -> hien cau tieng Viet nghe duoc + ban dich, nghe "ting" la da copy -> Ctrl+V.
+- Can "voice_api_key" (Groq, mien phi). Bat/tat: menu khay -> Dich giong noi.
+- Mic: Settings > Privacy > Microphone -> bat "Let desktop apps access your microphone".
+- Doi phim: sua "voice_key" trong config.json (vd "caps_lock").
+
+NGON NGU DICH: menu khay -> Ngon ngu dich -> Anh / Trung / Indonesia / Han.
+
+KIEM TRA & SUA (app hoc dan cach ban go)
+- Dich xong, o nho hien "Hieu la: <cau co dau>" trong 4 giay (khong chiem focus, van Ctrl+V duoc).
+- AI hieu sai: bam 2 lan Right Alt -> Tab -> sua cau tieng Viet cho dung -> Enter.
+  App dich lai va GHI NHO cach hieu (learned.json), lan sau tu dung lai.
+- Tu dien rieng: menu khay -> Tu dien rieng (user_dict.json), them "chu go": "nghia".
+
+DU PHONG GIONG NOI
+- Neu Groq loi / het luot, app tu chuyen sang Gemini (can "gemini_api_key" trong config.json).
+
+DICH NGUOC (Anh/Trung/Indo/Han -> Viet) de doc tin nhan cua nguoi khac
+- Boi den tin nhan (Anh/Trung/Indo/Han) -> Ctrl+C.
+- Bam nhanh 2 lan Right Ctrl (Ctrl ben phai) -> o vien xanh hien nghia tieng Viet.
+- Esc / Enter / click ra ngoai de dong (tu dong sau 20 giay).
+- Doi phim: sua "reverse_key" trong config.json (vd "f9").
+
+MENU (chuot phai icon khay)
+- Mo o dich (VI -> ngon ngu dang chon), Dich Clipboard (-> VI), Ngon ngu dich, Dich giong noi
+- Doi phim tat, Mo file cau hinh, Tu dien rieng, Cac cau da sua, Khoi dong cung Windows (bat/tat), Thoat
+
+LUU Y
+- Neu doi cho thu muc, chay lai QuickTranslate.exe 1 lan de cap nhat khoi dong cung Windows.
+- Game chay quyen Admin thi app cung phai chay quyen Admin moi nghe duoc phim.
+- Loi "timeout": tang "timeout" trong config.json len 5.0.

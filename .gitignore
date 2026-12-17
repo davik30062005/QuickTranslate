@@ -1,0 +1,16 @@
+# Cau hinh that (chua API key) - dung config.example.json lam mau
+config.json
+learned.json
+
+# Ban build / phat hanh
+QuickTranslate/*
+!QuickTranslate/watchdog.vbs
+build/
+dist/
+*.exe
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
